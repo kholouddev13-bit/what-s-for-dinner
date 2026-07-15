@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+
+  <link rel="stylesheet" href="style/bootstrap.min.css" />
+  <link rel="stylesheet" href="style/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style/main.css" />
+  <link rel="stylesheet" href="style/media.css" />
+</head>
+<body>
+
+
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon">
+          <i class="bi bi-egg-fried"></i>
+        </div>
+        <div class="brand-text">
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="savedBtn" title="Saved recipes">
+          <i class="bi bi-bookmark"></i>
+        </button>
+        <button class="icon-btn" id="historyBtn" title="History">
+          <i class="bi bi-clock-history"></i>
+        </button>
+        <button class="icon-btn" id="settingsBtn" title="Settings">
+          <i class="bi bi-gear"></i>
+        </button>
+        <div class="avatar">
+          <i class="bi bi-person-fill"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container main-container">
+    <div class="recipe-card">
+      <div class="row g-0">
+
+        <div class="col-lg-6 recipe-image-col">
+          <img id="mealImage" src="" alt="" class="recipe-image" />
+          <div class="rating-badge">
+            <i class="bi bi-star-fill"></i>
+            <span id="mealRating">0.0</span>
+            <span id="mealReviews" class="reviews-text">(0 reviews)</span>
+          </div>
+
+          <div class="meta-bar">
+            <div class="meta-item">
+              <div class="meta-icon meta-icon-time"><i class="bi bi-clock"></i></div>
+              <span class="meta-label">Prep Time</span>
+              <span class="meta-value" id="prepTime">0 min</span>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon meta-icon-fire"><i class="bi bi-fire"></i></div>
+              <span class="meta-label">Cook Time</span>
+              <span class="meta-value" id="cookTime">0 min</span>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon meta-icon-people"><i class="bi bi-people-fill"></i></div>
+              <span class="meta-label">Servings</span>
+              <span class="meta-value" id="servings">0 people</span>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-lg-6 recipe-details-col">
+          <div class="badges-row">
+            <span class="badge badge-category" id="mealCategory">Easy</span>
+            <span class="badge badge-cuisine" id="mealCuisine">Cuisine</span>
+          </div>
+
+          <div class="title-row">
+            <h2 class="recipe-title" id="mealName">Recipe Name</h2>
+            <div class="title-actions">
+              <button class="icon-btn icon-btn-square" id="bookmarkBtn" title="Save recipe">
+                <i class="bi bi-bookmark"></i>
+              </button>
+              <button class="icon-btn icon-btn-square" id="shareBtn" title="Share recipe">
+                <i class="bi bi-share-fill"></i>
+              </button>
+            </div>
+          </div>
+
+          <p class="recipe-description" id="mealDescription">Description goes here</p>
+
+          <div class="prep-warning" id="prepWarning">
+            <i class="bi bi-exclamation-triangle-fill"></i>
+            <div>
+              <strong>Extended Preparation Time</strong>
+              <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+            </div>
+          </div>
+
+        
+          <ul class="nav nav-tabs recipe-tabs" id="recipeTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients-pane" type="button">
+                <i class="bi bi-list-check"></i> Ingredients
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions-pane" type="button">
+                <i class="bi bi-book"></i> Instructions
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition-pane" type="button">
+                <i class="bi bi-pie-chart-fill"></i> Nutrition
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips-pane" type="button">
+                <i class="bi bi-lightbulb-fill"></i> Chef's Tips
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content recipe-tab-content">
+            <div class="tab-pane fade show active" id="ingredients-pane">
+              <ul class="ingredients-list" id="ingredientsList"></ul>
+            </div>
+
+            <div class="tab-pane fade" id="instructions-pane">
+              <ol class="instructions-list" id="instructionsList"></ol>
+            </div>
+
+            <div class="tab-pane fade" id="nutrition-pane">
+              <div class="nutrition-grid">
+                <div class="nutrition-item">
+                  <span class="nutrition-value" id="calories">0</span>
+                  <span class="nutrition-label">Calories</span>
+                </div>
+                <div class="nutrition-item">
+                  <span class="nutrition-value" id="protein">0g</span>
+                  <span class="nutrition-label">Protein</span>
+                </div>
+                <div class="nutrition-item">
+                  <span class="nutrition-value" id="carbs">0g</span>
+                  <span class="nutrition-label">Carbs</span>
+                </div>
+                <div class="nutrition-item">
+                  <span class="nutrition-value" id="fat">0g</span>
+                  <span class="nutrition-label">Fat</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="tips-pane">
+              <ul class="tips-list" id="tipsList"></ul>
+            </div>
+          </div>
+
+          <button class="btn-try-another" id="tryAnotherBtn">
+            <i class="bi bi-arrow-repeat"></i> Try Another Recipe
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

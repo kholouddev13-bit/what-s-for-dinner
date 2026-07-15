@@ -1,0 +1,132 @@
+@media (max-width: 991px) {
+  .recipe-image-col {
+    min-height: 420px;
+  }
+
+  .recipe-details-col {
+    padding: 26px;
+  }
+
+  .recipe-title {
+    font-size: 1.7rem;
+  }
+
+  .nutrition-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 767px) {
+  .header-inner {
+    padding: 14px 16px;
+  }
+
+  .brand-text h1 {
+    font-size: 1.1rem;
+  }
+
+  .brand-text p {
+    display: none;
+  }
+
+  .header-actions .icon-btn:nth-child(2) {
+    display: none; 
+  }
+
+  .main-container {
+    padding-top: 18px;
+    padding-bottom: 40px;
+  }
+
+  .recipe-image-col {
+    min-height: 320px;
+  }
+
+  .meta-bar {
+    padding: 12px 6px;
+    border-radius: 14px;
+  }
+
+  .meta-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+
+  .meta-label {
+    font-size: 0.68rem;
+  }
+
+  .meta-value {
+    font-size: 0.82rem;
+  }
+
+  .recipe-details-col {
+    padding: 20px;
+  }
+
+  .title-row {
+    flex-wrap: wrap;
+  }
+
+  .recipe-title {
+    font-size: 1.4rem;
+  }
+
+  .recipe-tabs .nav-link {
+    font-size: 0.8rem;
+    margin-right: 10px;
+    padding: 8px 4px;
+  }
+
+  .recipe-tabs .nav-link i {
+    display: none; 
+  }
+}
+
+
+@media (max-width: 480px) {
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 17px;
+  }
+
+  .avatar {
+    width: 34px;
+    height: 34px;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  .rating-badge {
+    top: 12px;
+    left: 12px;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .meta-bar {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .nutrition-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nutrition-value {
+    font-size: 1.25rem;
+  }
+
+  .btn-try-another {
+    padding: 12px;
+    font-size: 0.92rem;
+  }
+}
